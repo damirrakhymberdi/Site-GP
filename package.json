@@ -1,0 +1,38 @@
+{
+  "name": "gp-group-portal",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:frontend": "vite",
+    "dev:backend": "npm --prefix backend run dev",
+    "build:frontend": "tsc -b && vite build",
+    "build:backend": "npm --prefix backend run build",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "install:backend": "npm install --prefix backend"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "clsx": "latest",
+    "framer-motion": "latest",
+    "lucide-react": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-router-dom": "latest",
+    "react-simple-maps": "^3.0.0",
+    "typescript": "latest",
+    "vite": "latest",
+    "world-atlas": "^2.0.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "@types/react-simple-maps": "^3.0.6",
+    "autoprefixer": "latest",
+    "postcss": "latest",
+    "tailwindcss": "latest"
+  }
+}
