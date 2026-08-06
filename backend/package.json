@@ -37,7 +37,10 @@
     "pg": "latest",
     "reflect-metadata": "latest",
     "rxjs": "latest",
+    "ts-node": "latest",
     "typeorm": "latest",
+    "typeorm-ts-node-commonjs": "latest",
+    "tsconfig-paths": "latest",
     "uuid": "latest"
   },
   "devDependencies": {
@@ -54,9 +57,6 @@
     "prettier": "latest",
     "source-map-support": "latest",
     "ts-loader": "latest",
-    "ts-node": "latest",
-    "typeorm-ts-node-commonjs": "latest",
-    "tsconfig-paths": "latest",
     "typescript": "latest"
   }
 }
